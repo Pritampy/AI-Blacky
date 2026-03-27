@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment files with secrets
+.env
+.env.local
+
+# Config files with API keys (in user home - already gitignored by default)
+# But also ignore any local config files
+config.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build outputs
+*.tgz
+
+# Memory/RL data
+.rl-data/
+memory.json
+
+# Electron (optional - can rebuild)
+out/
+.history
+.planning
+.qoder
+HELPER

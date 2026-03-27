@@ -1,0 +1,46 @@
+{
+  "name": "ubuntu-ai-agent",
+  "version": "0.1.0",
+  "description": "CLI-based AI agent for Ubuntu that understands natural language commands",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "ubuntu-ai-agent": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "node esbuild.config.js",
+    "start": "node dist/cli.js",
+    "dev": "node --loader tsx src/index.ts",
+    "gui": "node esbuild.config.js && electron --no-sandbox --disable-gpu-sandbox dist/electron/main.cjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "agent",
+    "ubuntu",
+    "openrouter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@openrouter/sdk": "^0.9.0",
+    "commander": "^14.0.0",
+    "electron": "^41.0.3",
+    "inquirer": "^10.0.0",
+    "picocolors": "^1.0.0",
+    "pino": "^9.0.0",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.4.0"
+  }
+}
